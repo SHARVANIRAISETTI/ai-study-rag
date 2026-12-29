@@ -1,0 +1,127 @@
+{
+  "dataset": "Built-in synthetic CS notes, 12 hand-labelled questions",
+  "evaluated": 12,
+  "hitAt3": 1,
+  "mrr": 1,
+  "abstentionAccuracy": 1,
+  "cases": [
+    {
+      "question": "What are the four Coffman conditions for deadlock?",
+      "expectedPage": 2,
+      "predictedPages": [
+        2
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What is a page fault?",
+      "expectedPage": 2,
+      "predictedPages": [
+        2
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What does ACID stand for?",
+      "expectedPage": 3,
+      "predictedPages": [
+        3
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "Explain atomicity in transactions.",
+      "expectedPage": 3,
+      "predictedPages": [
+        3
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What data structure does breadth-first search use?",
+      "expectedPage": 1,
+      "predictedPages": [
+        1,
+        5
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What is the difference between TCP and UDP?",
+      "expectedPage": 4,
+      "predictedPages": [
+        4
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "How does Dijkstra handle edge weights?",
+      "expectedPage": 5,
+      "predictedPages": [
+        5
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "expectedPage": 5,
+      "predictedPages": [
+        5,
+        1
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "Explain retrieval-augmented generation and evidence.",
+      "expectedPage": 6,
+      "predictedPages": [
+        6
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What does mean reciprocal rank measure?",
+      "expectedPage": 6,
+      "predictedPages": [
+        6
+      ],
+      "answerable": true,
+      "rank": 1,
+      "pass": true
+    },
+    {
+      "question": "What is the capital of Argentina?",
+      "expectedPage": null,
+      "predictedPages": [],
+      "answerable": false,
+      "rank": null,
+      "pass": true
+    },
+    {
+      "question": "Explain photosynthesis in green plants.",
+      "expectedPage": null,
+      "predictedPages": [],
+      "answerable": false,
+      "rank": null,
+      "pass": true
+    }
+  ]
+}
