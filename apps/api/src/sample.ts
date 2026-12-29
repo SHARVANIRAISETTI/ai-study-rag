@@ -1,0 +1,16 @@
+import type { Page } from './types';
+export const SAMPLE_NAME = 'Computer Science Study Notes.txt';
+export const SAMPLE_PAGES: Page[] = [
+  { page: 1, text: 'Data structures: A stack follows last in, first out (LIFO). Push adds an item and pop removes the top. A queue follows first in, first out (FIFO). Breadth-first search uses a queue; depth-first search uses a stack or recursion. In a binary search tree, keys smaller than the current node go left and larger keys go right. An inorder traversal visits keys in sorted order if the tree has unique keys.' },
+  { page: 2, text: 'Operating systems: A deadlock happens when processes wait indefinitely for resources held by one another. Coffman conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Preventing any one necessary condition prevents deadlock. A page fault occurs when a referenced virtual memory page is absent from physical memory. The operating system loads the page if the reference is valid. Thrashing occurs when excessive paging reduces useful work.' },
+  { page: 3, text: 'Databases: ACID stands for atomicity, consistency, isolation, and durability. Atomicity means a transaction commits completely or rolls back. Normalization minimizes redundancy and update anomalies. In third normal form (3NF), a nontrivial functional dependency X -> A must have a superkey X or a prime attribute A. An index speeds up certain lookups but adds write and storage overhead. SQL joins combine rows based on related columns.' },
+  { page: 4, text: 'Networks: TCP provides reliable ordered byte-stream delivery with sequence numbers, acknowledgements and retransmission. UDP provides datagrams without a built-in delivery guarantee or ordering guarantee. DNS resolves host names into records such as IP addresses. HTTP is an application-layer protocol; HTTPS uses TLS to protect confidentiality and integrity in transit. A port identifies an application endpoint.' },
+  { page: 5, text: 'Algorithms: Binary search operates on sorted input and halves the search interval each step, using O(log n) comparisons. Merge sort takes O(n log n) time in worst case with O(n) additional array space. Dijkstra finds shortest paths when all edge weights are nonnegative. Bellman-Ford supports negative edges and detects reachable negative cycles. Dynamic programming solves overlapping subproblems by storing computed results.' },
+  { page: 6, text: 'AI systems: Retrieval-augmented generation (RAG) retrieves evidence from a document corpus before sending the question and context to a language model. Chunking determines passage boundaries; overlap preserves context around boundaries but increases repeated text. Lexical BM25 retrieval relies on word matching and term rarity. Precision at k describes the proportion of top-k hits that are relevant. Recall at k measures the proportion of known relevant passages retrieved. Mean reciprocal rank (MRR) averages the reciprocal rank of the first relevant passage. Evidence citations improve traceability but do not guarantee truth. A grounded assistant should abstain if evidence is insufficient.' }
+];
+export const SAMPLE_QUESTIONS = [
+  'What are the four Coffman conditions for deadlock?',
+  'What is the difference between TCP and UDP?',
+  'What does ACID stand for?',
+  'How does retrieval-augmented generation work?'
+];
