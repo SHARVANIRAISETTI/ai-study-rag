@@ -1,0 +1,22 @@
+{
+  "name": "ai-study-rag",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm run dev -w @study/api\" \"npm run dev -w @study/web\"",
+    "build": "npm run build -w @study/api && npm run build -w @study/web",
+    "test": "npm run test -w @study/api",
+    "evaluate": "npm run evaluate -w @study/api",
+    "start": "npm run start -w @study/api"
+  },
+  "devDependencies": {
+    "concurrently": "9.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
